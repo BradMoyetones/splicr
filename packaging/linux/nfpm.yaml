@@ -10,7 +10,7 @@ version_schema: semver
 release: 1
 section: utils
 priority: optional
-maintainer: Brad Moyetones <brad.moyetones@gmail.com>
+maintainer: Brad Moyetones <contact@itsbrad.dev>
 homepage: https://github.com/BradMoyetones/splicr
 license: MIT
 description: |-
