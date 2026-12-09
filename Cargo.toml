@@ -19,19 +19,19 @@ splicr-platform = { path = "crates/platform" }
 splicr-ui = { path = "crates/ui" }
 splicr-update = { path = "crates/update" }
 # Reads xlsx, xlsm, xlsb, xls and ods. Pure Rust, MIT.
-calamine = { version = "0.38", default-features = false }
+calamine = { version = "0.39", default-features = false }
 # Checking the packages' signatures (the updater) and making them (`cargo xtask sign`).
 ed25519-dalek = "3.0"
-eframe = { version = "0.37", default-features = false, features = ["accesskit", "default_fonts", "glow"] }
+eframe = { version = "0.38", default-features = false, features = ["accesskit", "default_fonts", "glow"] }
 egui_extras = { version = "0.37", default-features = false, features = ["svg"] }
 log = "0.4"
 pollster = "1.0"
 raw-window-handle = "0.6"
 # The file dialogs, as ArtCraft's apps use them. No default features: those are Linux's.
-rfd = { version = "0.17", default-features = false }
+rfd = { version = "0.18", default-features = false }
 # Writes xlsx. Pure Rust, MIT OR Apache-2.0.
 # `constant_memory` writes rows straight to disk, so big exports needn't fit in memory twice.
-rust_xlsxwriter = { version = "0.102", default-features = false, features = ["constant_memory"] }
+rust_xlsxwriter = { version = "0.105", default-features = false, features = ["constant_memory"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 sha2 = "0.11"
@@ -39,7 +39,7 @@ sys-locale = "0.3"
 toml = "1"
 winit = { version = "0.30", default-features = false }
 winresource = "0.1"
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_Graphics_Dwm",
     "Win32_System_LibraryLoader",
