@@ -19,4 +19,4 @@ snapshots = ["dep:egui_kittest"]
 [dependencies]
 eframe = { workspace = true }
 egui_extras = { workspace = true }
-egui_kittest = { version = "0.37", features = ["snapshot", "wgpu"], optional = true }
+egui_kittest = { version = "0.38", features = ["snapshot", "wgpu"], optional = true }
